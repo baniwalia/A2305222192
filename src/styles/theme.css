@@ -1,0 +1,100 @@
+body {
+  background-color: #282e31;
+  font-family: 'Roboto', sans-serif; 
+}
+
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.card {
+  background-color: #1a1a1a;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 0 15px rgba(30, 136, 229, 0.2);
+}
+
+.heading
+{
+   color: #ffffff;
+  margin-bottom: 16px; 
+}
+
+input[type="text"], input[type="url"], textarea {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  margin-bottom: 20px;
+  border: 1px solid #333;
+  border-radius: 10px;
+  background-color: #3c3c3c;
+  color: #ffffff;
+  font-size: 16px;
+  transition: border-color 0.3s;
+  cursor: pointer; 
+}
+
+input:focus, textarea:focus {
+  outline: none;
+  border-color: #1e88e5;
+  box-shadow: 0 0 5px rgba(30, 136, 229, 0.5);
+}
+
+button {
+  margin-left: 14px;
+  background-color: #1e88e5;
+  color: white;
+  padding: 12px 24px;
+  font-size: 16px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer; 
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background-color: #1565c0;
+  box-shadow: 0 0 10px #1e88e5;
+}
+
+.link {
+  color: #90caf9;
+  text-decoration: none;
+}
+
+.link:hover {
+  text-decoration: underline;
+  color: #42a5f5;
+}
+.stat-block {
+  margin-top: 20px;
+  padding: 15px;
+  border: 1px solid #00aaff;
+  border-radius: 10px;
+  background-color: #111;
+}
+
+.click-list {
+  margin-top: 10px;
+  padding-left: 20px;
+}
+
+.click-time {
+  color: #00aaff;
+}
+
+.click-source {
+  color: #55ddff;
+  margin-left: 5px;
+}
+
+.click-location {
+  color: #999;
+  margin-left: 5px;
+}
+
+.dimmed {
+  color: #888;
+}
